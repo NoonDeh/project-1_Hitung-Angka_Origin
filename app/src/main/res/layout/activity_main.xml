@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="12dp"
+    android:layout_margin="10dp"
+    tools:context=".MainActivity">
+
+    <!--ukuran-->
+    <!---->
+    <!-- layout_width/height="match_parent" : digunakan untuk membuat ukuran elemen menjadi full(menutupi seluruh layar)/menyesuaikan besar perangkat -->
+    <!-- layout_width/height="wrap_content" : digunakan untuk menyesuaikan bentuk asli/awal dari elemen (!belum valid)-->
+    <!--layout_weight                       : digunakan untuk mengklaim sisa area yang ada dilayar menjadi miliknya-->
+
+    <!--Tata letak elemen-->
+    <!-- padding                            : memberi jarak pada sekitar/area dalam untuk elemen (didalam elemen)-->
+    <!-- layout_margin                      : memberi jarak pada sekitar/area luar untuk elemen -->
+    <!-- gravity                            : digunakan untuk meletakkan-->
+    <!---->
+
+    <!---->
+    <!---->
+
+    <!--Memasukkan strings.xml  : , colors.xml : , themes.xml : -->
+
+
+    <Button
+        android:id="@+id/Toast"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/toast"
+        android:onClick="Hitung"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:layout_editor_absoluteY="38dp" />
+
+    <TextView
+        android:id="@+id/Teks_1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="150sp"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="10dp"
+        android:background="@color/yellow"
+        android:textColor="@color/red"
+        android:textStyle="bold"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:text="1" />
+
+    <Button
+        android:id="@+id/button2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="COUNT"
+        android:onClick="klikTombol"/>
+
+</LinearLayout>
