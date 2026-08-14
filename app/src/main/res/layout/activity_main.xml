@@ -28,15 +28,49 @@
     <!--Memasukkan strings.xml  : , colors.xml : , themes.xml : -->
 
 
+<!--    EditText = memasukkan teks menggunakan keyboard-->
+<!--    SeekBar = Menggeser ke kiri atau kekanan-->
+<!--    checkbox = mencentang-->
+<!--    radio = pilihan (memilih satu)-->
+<!--    switch = menyalakan/mematikan-->
+
+<!--    textCapCharacters = huruf kapital-->
+
+<!--    textCapSentences = Awali setiap kalimat dgn huruf kapital-->
+<!--    textPassword = sembunyikan kata sandi yang dimasukkan-->
+<!--    number = batasi entri teks ke angka-->
+<!--    textEmailAddress = tampilan papan ketik dengan "@"-->
+<!--    phone = menampilkan nomor pada papan keyboard-->
+<!--    datetime = menampilkan keypad numberik dengan type tanggal-->
+
+
     <Button
         android:id="@+id/Toast"
+        style="@style/Widget.Material3.Button"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="@string/toast"
         android:onClick="Hitung"
+        android:text="@string/welcome"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         tools:layout_editor_absoluteY="38dp" />
+
+<!--    Untuk mengatur Target-->
+
+<!--    <TextView-->
+<!--        android:id="@+id/Target"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:textSize="30sp"-->
+<!--        android:layout_marginTop="10dp"-->
+<!--        android:layout_marginBottom="10dp"-->
+<!--        android:background="@color/black"-->
+<!--        android:textColor="@color/white"-->
+<!--        android:textStyle="bold"-->
+<!--        android:gravity="center"-->
+
+<!--        android:layout_gravity="center"-->
+<!--        android:text="1" />-->
 
     <TextView
         android:id="@+id/Teks_1"
@@ -45,11 +79,12 @@
         android:textSize="150sp"
         android:layout_marginTop="10dp"
         android:layout_marginBottom="10dp"
-        android:background="@color/yellow"
-        android:textColor="@color/red"
+        android:background="@color/Palet_1"
+        android:textColor="@color/Palet_2"
         android:textStyle="bold"
         android:layout_weight="1"
         android:gravity="center"
+
         android:layout_gravity="center"
         android:text="1" />
 
@@ -59,5 +94,12 @@
         android:layout_height="wrap_content"
         android:text="COUNT"
         android:onClick="klikTombol"/>
+
+    <Button
+        android:id="@+id/buttonReset"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="RESET"
+        android:onClick="klikTombolRiset"/>
 
 </LinearLayout>
